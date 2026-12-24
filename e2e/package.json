@@ -1,0 +1,13 @@
+{
+  "name": "snippetvault-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser tests: user journeys, accessibility (axe) and a stored-XSS probe",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "axe-core": "^4.10.0"
+  }
+}
